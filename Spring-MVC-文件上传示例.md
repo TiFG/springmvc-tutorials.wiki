@@ -1,7 +1,17 @@
 
 ## 1.maven依赖
 ```
-    <springframework.version>4.3.6.RELEASE</springframework.version>
+    <properties>
+        <jackson.version>2.8.9</jackson.version>
+        <servlet-api.version>3.1.0</servlet-api.version>
+        <springframework.version>4.3.6.RELEASE</springframework.version>
+        <logback.version>1.2.3</logback.version>
+        <slf4j.version>1.7.25</slf4j.version>
+        <mockito.version>2.2.29</mockito.version>
+        <junit.version>4.12</junit.version>
+        <java.version>1.8</java.version>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
 
         <!-- springframework -->
         <dependency>
