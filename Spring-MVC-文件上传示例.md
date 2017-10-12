@@ -1,6 +1,8 @@
 
 ## 1.maven依赖
 ```
+    <springframework.version>4.3.6.RELEASE</springframework.version>
+
         <!-- springframework -->
         <dependency>
             <groupId>org.springframework</groupId>
